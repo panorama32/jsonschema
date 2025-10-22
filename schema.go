@@ -39,6 +39,9 @@ type Schema struct {
 	PatternProperties    map[string]*Schema                      `json:"patternProperties,omitempty"`    // section 10.3.2.2
 	AdditionalProperties *Schema                                 `json:"additionalProperties,omitempty"` // section 10.3.2.3
 	PropertyNames        *Schema                                 `json:"propertyNames,omitempty"`        // section 10.3.2.4
+	// RFC draft-bhutton-json-schema-01 section 11 (A Vocabulary for Unevaluated Locations)
+	UnevaluatedItems      *Schema `json:"unevaluatedItems,omitempty"`      // section 11.2
+	UnevaluatedProperties *Schema `json:"unevaluatedProperties,omitempty"` // section 11.3
 	// RFC draft-bhutton-json-schema-validation-00, section 6
 	Type              string              `json:"type,omitempty"`              // section 6.1.1
 	Enum              []any               `json:"enum,omitempty"`              // section 6.1.2
